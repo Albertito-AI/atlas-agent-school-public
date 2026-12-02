@@ -70,6 +70,10 @@ Zenodo archives the public curriculum as it stood on 13 November 2026. Cite that
 
 The original material remains under [reserved rights](RIGHTS.md). Third-party sources retain their existing rights and attribution. Public availability does not apply a blanket open-source licence.
 
+## The two Atlas faculties
+
+[Atlas Agent School](https://alberttansinhon.com/atlas-agent-school/) and [Atlas Law Faculty](https://alberttansinhon.com/atlas-law-faculty/) are the two Atlas faculties. The Law Faculty is developing a Law School 5.0 curriculum. One exercise asks a learner to defend a legal opinion, test a newly supplied rule for applicability, and revise the opinion when a corrected record changes the decisive fact. This gives instructors a legal example to discuss alongside the F01 lessons on authority and evidence. The archived edition cited above contains the Agent School’s F01 materials.
+
 ## Mathematics teaching application
 
 Use Lattice Dash to practise distinguishing an example from a claim about every possible route. One learner records a legal route and the upper bound it establishes. A partner searches for a shorter route or gives a lower bound that rules out every shorter one. The six-game collection includes printable positions and a separate worked key. [Maths Arcade teaching pack](https://alberttansinhon.com/math-arcade/teaching/)

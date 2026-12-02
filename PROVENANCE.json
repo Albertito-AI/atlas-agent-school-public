@@ -40,10 +40,10 @@
     },
     {
       "path": "README.md",
-      "sha256": "78c59b8889f5fbdf8a99106e192d65cc191aaf235f32c9f61d92e4f1b348e63c",
-      "bytes": 6692,
+      "sha256": "a2eec8dc9b9515fef7c4178ef1b932a6fef0f23be32183481d7e7b48ea5f1680",
+      "bytes": 7307,
       "source_path": null,
-      "change_note": "New public-edition material. A link to the sport governance teaching application was added on 25 November 2026. Added the archived edition citation and maintainer instructions. Added the external Maths Arcade teaching application."
+      "change_note": "New public-edition material. A link to the sport governance teaching application was added on 25 November 2026. Added the archived edition citation and maintainer instructions. Added the external Maths Arcade teaching application. Added public links to the two Atlas faculties and a Law Faculty teaching example."
     },
     {
       "path": "RELEASE_REVIEW.md",
