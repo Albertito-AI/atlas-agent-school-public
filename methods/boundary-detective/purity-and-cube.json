@@ -1,0 +1,51 @@
+{
+  "premises": [
+    {
+      "op": "implies",
+      "args": [
+        {
+          "var": "Flat"
+        },
+        {
+          "var": "Half"
+        }
+      ]
+    },
+    {
+      "op": "implies",
+      "args": [
+        {
+          "op": "not",
+          "args": [
+            {
+              "var": "Flat"
+            }
+          ]
+        },
+        {
+          "var": "Half"
+        }
+      ]
+    },
+    {
+      "var": "Half"
+    },
+    {
+      "op": "iff",
+      "args": [
+        {
+          "var": "Quarter"
+        },
+        {
+          "var": "Flat"
+        }
+      ]
+    },
+    {
+      "var": "Quarter"
+    }
+  ],
+  "conclusion": {
+    "var": "Flat"
+  }
+}

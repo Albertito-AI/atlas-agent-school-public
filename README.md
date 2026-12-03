@@ -78,6 +78,8 @@ The original material remains under [reserved rights](RIGHTS.md). Third-party so
 
 Use Lattice Dash to practise distinguishing an example from a claim about every possible route. One learner records a legal route and the upper bound it establishes. A partner searches for a shorter route or gives a lower bound that rules out every shorter one. The six-game collection includes printable positions and a separate worked key. [Maths Arcade teaching pack](https://alberttansinhon.com/math-arcade/teaching/)
 
+Boundary Detective starts with two hidden spectra that give the same purity. Learners exhibit the counterexample, select a distinguishing moment and test how measurement error changes their conclusion. The worked example includes two inputs for the public logic checker. [Run the F01 exercise](methods/boundary-detective/README.md) · [Play Boundary Detective](https://alberttansinhon.com/math-arcade/boundary-detective/)
+
 ## Sport governance teaching application
 
 Assign a records agent, a finance reviewer and an athlete representative different evidence in the venue exercise. Compare their answers before a director signs. [Exercise and records](https://github.com/Albertito-AI/sport-governance-and-administration/blob/main/lab/README.md) · [Albert Tan’s book and teaching companion](https://alberttansinhon.com/sport-governance/).

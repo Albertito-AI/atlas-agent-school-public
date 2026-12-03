@@ -40,10 +40,10 @@
     },
     {
       "path": "README.md",
-      "sha256": "a2eec8dc9b9515fef7c4178ef1b932a6fef0f23be32183481d7e7b48ea5f1680",
-      "bytes": 7307,
+      "sha256": "116216002d896b8ddc428ff6239d8ceda59038599372f857616037480950742c",
+      "bytes": 7730,
       "source_path": null,
-      "change_note": "New public-edition material. A link to the sport governance teaching application was added on 25 November 2026. Added the archived edition citation and maintainer instructions. Added the external Maths Arcade teaching application. Added public links to the two Atlas faculties and a Law Faculty teaching example."
+      "change_note": "New public-edition material. A link to the sport governance teaching application was added on 25 November 2026. Added the archived edition citation and maintainer instructions. Added the external Maths Arcade teaching application. Added public links to the two Atlas faculties and a Law Faculty teaching example. Added a link to the optional post-edition Boundary Detective teaching application."
     },
     {
       "path": "RELEASE_REVIEW.md",
@@ -107,10 +107,10 @@
     },
     {
       "path": "curriculum/foundation-01/README.md",
-      "sha256": "9d281ef01e19869262796036aa1f33d98a37cc2f7b97ae14cfae86c43b305a1a",
-      "bytes": 2779,
+      "sha256": "1df5c19752404edd3f76bc52e3b93ae0c4afa39cdc3eb0ce59fc460745931ed6",
+      "bytes": 2937,
       "source_path": "curriculum/foundation-01/README.md",
-      "change_note": "Rewritten for selected public core; removed OX1 counts, private links and unavailable classroom commands",
+      "change_note": "Rewritten for selected public core; removed OX1 counts, private links and unavailable classroom commands Added a link to the optional post-edition Boundary Detective teaching application.",
       "source_git_blob_sha": "6728e8b6e404dc8d855c07a9e7ff4a9ac6b3d710"
     },
     {
@@ -279,6 +279,27 @@
       "source_path": "docs/RESEARCH.md",
       "change_note": "Selected educational research references; omitted identity/deployment section; institutional NIST citation style",
       "source_git_blob_sha": "d437768f7a18a939e4e8b7d08e6081e3a8785b8e"
+    },
+    {
+      "path": "methods/boundary-detective/README.md",
+      "sha256": "20b4a75cf76681e95cefe33755087a25d0ffaf81d17cce35a9068cb67a762ceb",
+      "bytes": 4547,
+      "source_path": null,
+      "change_note": "Optional Boundary Detective teaching application written for the public repository after the archived edition."
+    },
+    {
+      "path": "methods/boundary-detective/purity-and-cube.json",
+      "sha256": "7b7d8be5de0f7d05b787152db2f3b21b17266751da57c51e86bdb77c6603b06e",
+      "bytes": 666,
+      "source_path": null,
+      "change_note": "Original input for the optional post-edition Boundary Detective teaching application."
+    },
+    {
+      "path": "methods/boundary-detective/purity-only.json",
+      "sha256": "6c5ad087584cce6f62647a6aa916becb12e5a99ece25dccb3bcf6a3ab0120ea5",
+      "bytes": 482,
+      "source_path": null,
+      "change_note": "Original input for the optional post-edition Boundary Detective teaching application."
     },
     {
       "path": "pyproject.toml",
