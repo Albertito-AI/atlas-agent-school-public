@@ -23,6 +23,7 @@ Each lesson has an original worked example, transfer prompt and reading referenc
 - Use [response-template.json](response-template.json) for a concise external decision record.
 - Use the [teacher guide](teacher-guide.md) for feedback and fresh practice.
 - Use the [assessment protocol](assessment.md) for anchored review and a proposed controlled study.
+- Try the optional [Boundary Detective exercise](../../methods/boundary-detective/README.md) to test a claim against a countermodel and a second measurement.
 - Consult [SOURCES.md](SOURCES.md) for the dated historical bibliographic record and its limitations.
 
 No full classroom, operational enrolment service or automatic six-dimensional capstone grader is provided. The small command-line utility supports only the two formal-checker modes described in the root README. The OX1 operational extension and F02 module are outside this public core edition.
