@@ -49,6 +49,6 @@ Award one point each for both purity calculations, a specific countermodel, both
 
 ## Transfer to the game
 
-Play one round and record the first observation, two explanations that fit it, and one measurement on which their predictions differ. Explain how the game reveals whether the measurement separated those explanations. The fixed fractions above provide a reproducible classroom example. [Play Boundary Detective](https://alberttansinhon.com/math-arcade/boundary-detective/)
+Play one round and record the first observation, two explanations that fit it, and one measurement on which their predictions differ. Explain how the game reveals whether the measurement separated those explanations. The fixed fractions above provide a reproducible classroom example. [Play Boundary Detective](https://albertito-ai.github.io/Albertito-AI/math-arcade/boundary-detective/)
 
 For the finite boundary models and their tests, start with the Atlas experiment collection. The original replica-moment problem gives the wider mathematical question. [Atlas experiments](https://github.com/Albertito-AI/atlas-open-mathematics/tree/main/research/holography/experiments) · [Replica moments](https://github.com/Albertito-AI/atlas-open-mathematics/blob/main/research/holography/09-replica-moments.md)

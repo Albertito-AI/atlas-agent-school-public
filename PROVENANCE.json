@@ -282,8 +282,8 @@
     },
     {
       "path": "methods/boundary-detective/README.md",
-      "sha256": "20b4a75cf76681e95cefe33755087a25d0ffaf81d17cce35a9068cb67a762ceb",
-      "bytes": 4547,
+      "sha256": "5e02da12affba07737cc302da5f4a5fff56fae64ad821bbe48eae6b4a433f5f5",
+      "bytes": 4563,
       "source_path": null,
       "change_note": "Optional Boundary Detective teaching application written for the public repository after the archived edition."
     },
