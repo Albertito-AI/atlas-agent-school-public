@@ -316,6 +316,13 @@
       "change_note": "New public-edition review or validation material The verifier also checks declared byte counts and duplicate inventory paths."
     },
     {
+      "path": "tests/test_boundary_detective.py",
+      "sha256": "b852e8c7183b3aa2b323fe77d0d4c4669303e2edbc8761baa174f28d7814f080",
+      "bytes": 1247,
+      "source_path": null,
+      "change_note": "Executable regression for the optional public Boundary Detective exercise."
+    },
+    {
       "path": "tests/test_finite_logic.py",
       "sha256": "285ed4e16b49a0bb5471b7c5173d7462fb8148a11289697c55eb8732baf41786",
       "bytes": 12231,
