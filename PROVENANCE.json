@@ -19,10 +19,10 @@
     },
     {
       "path": ".github/workflows/native-validation.yml",
-      "sha256": "435b78e2400d161c5cf82bd291a2718cb20ee92f8da757a92141f10ae778a398",
-      "bytes": 979,
+      "sha256": "8f5529159a06df6d3a2e027580bd8472508def22d44e1f832959d6b40df0aa6c",
+      "bytes": 1127,
       "source_path": null,
-      "change_note": "New public-edition native validation workflow; original curriculum unchanged."
+      "change_note": "5 December 2026 maintenance: safe release-manifest validation, regression checks and bounded CI reruns; educational material unchanged."
     },
     {
       "path": ".gitignore",
@@ -310,10 +310,10 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "sha256": "e8a825a5ffcb19671d56cdecfcc64685824f6918b7f3e06e99748b89565e144b",
-      "bytes": 2703,
+      "sha256": "0fe2c18bf9ef1f6b4d8f85580dff25f14402c7ff61774686031dd8ba33303247",
+      "bytes": 4665,
       "source_path": null,
-      "change_note": "New public-edition review or validation material The verifier also checks declared byte counts and duplicate inventory paths."
+      "change_note": "5 December 2026 maintenance: safe release-manifest validation, regression checks and bounded CI reruns; educational material unchanged."
     },
     {
       "path": "tests/test_boundary_detective.py",
@@ -345,6 +345,13 @@
       "source_path": "tests/test_logic.py",
       "change_note": "Selected source file; final newline normalised",
       "source_git_blob_sha": "14416718d90984dfc6ed21d4726e69fcca26fc30"
+    },
+    {
+      "path": "tests/test_release_manifest.py",
+      "sha256": "efecd2605fbc09d3355cdd4fa5d9977e848fe8503451af1a3079611720630c53",
+      "bytes": 4468,
+      "source_path": null,
+      "change_note": "5 December 2026 maintenance: safe release-manifest validation, regression checks and bounded CI reruns; educational material unchanged."
     }
   ]
 }
