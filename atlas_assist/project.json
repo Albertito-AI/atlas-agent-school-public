@@ -1,0 +1,12 @@
+{
+  "project": "atlas-agent-school-public",
+  "sources": [
+    "README.md",
+    "methods/EDUCATIONAL_PRINCIPLES.md",
+    "methods/RESEARCH_FOUNDATIONS.md",
+    "RIGHTS.md",
+    "curriculum/foundation-01/README.md",
+    "curriculum/foundation-01/teacher-guide.md"
+  ],
+  "sample_query": "foundation practice"
+}
