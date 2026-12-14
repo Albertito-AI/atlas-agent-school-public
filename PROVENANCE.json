@@ -355,24 +355,24 @@
     },
     {
       "path": "atlas_assist/README.md",
-      "sha256": "7554cb6d8069f55b67473c53b5327695c5226e8f05e6381b7bc4d4c646338459",
-      "bytes": 2862,
+      "sha256": "d5971d383f65eae2f909867c9295c4e8294fb8213f9c0675531c9710b5a987a1",
+      "bytes": 2926,
       "source_path": null,
-      "change_note": "Post-release local assistant for public practice. Archived curriculum unchanged."
+      "change_note": "14 December 2026. Bounded local assistant requests and query-specific search statistics. Curriculum unchanged."
     },
     {
       "path": "atlas_assist/assist.py",
-      "sha256": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
-      "bytes": 12309,
+      "sha256": "a32d1d7832645281f10612241bccf7db7fdeaa14a33ec63a2dd93589abbfe02d",
+      "bytes": 13862,
       "source_path": null,
-      "change_note": "Post-release local assistant for public practice. Archived curriculum unchanged."
+      "change_note": "14 December 2026. Bounded local assistant requests and query-specific search statistics. Curriculum unchanged."
     },
     {
       "path": "atlas_assist/check_assist.py",
-      "sha256": "0d8ba785cfdc3d791b2749d852ba01dc876f9c83468e8939f7d3d3048e87053d",
-      "bytes": 5379,
+      "sha256": "6a0c58494e5a25dd927e3859657932d799ab0b51694ab5a1d57900adee52fb14",
+      "bytes": 6960,
       "source_path": null,
-      "change_note": "Post-release local assistant for public practice. Archived curriculum unchanged."
+      "change_note": "14 December 2026. Bounded local assistant requests and query-specific search statistics. Curriculum unchanged."
     },
     {
       "path": "atlas_assist/check_domain.py",
