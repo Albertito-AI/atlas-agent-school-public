@@ -394,6 +394,13 @@
       "bytes": 310,
       "source_path": null,
       "change_note": "Post-release local assistant for public practice. Archived curriculum unchanged."
+    },
+    {
+      "path": "LEARNING.md",
+      "sha256": "a0becc4ec88191b419b18740af504851c0ee474af9a616a18cf475770a9bce81",
+      "bytes": 2819,
+      "source_path": null,
+      "change_note": "Optional post-release extension of the public Boundary Detective exercise. Archived curriculum unchanged."
     }
   ]
 }
